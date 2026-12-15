@@ -4,7 +4,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-mejia-acosta-7258962aa)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:magabriel1604@gmail.com)
-[![Live Demo](https://img.shields.io/badge/Featured_Demo-CodeSync_AI-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://code-sync-ai-eight.vercel.app/)
+[![Kovexo Live](https://img.shields.io/badge/Live_Demo-Kovexo-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kovexo.vercel.app/)
+[![CodeSync AI Live](https://img.shields.io/badge/Live_Demo-CodeSync_AI-1E293B?style=for-the-badge&logo=vercel&logoColor=white)](https://code-sync-ai-eight.vercel.app/)
 
 ---
 
@@ -14,8 +15,8 @@ I'm a Software Engineering student at **INTEC** in Santo Domingo, Dominican Repu
 
 Outside of work, I focus on building end-to-end production systems—from real-time collaborative platforms and transactional APIs to applied Machine Learning microservices and GitOps pipelines.
 
-- 🔭 **Currently building:** **Kovexo**, a full-stack e-commerce platform with an admin dashboard, Stripe webhooks, Redis caching, and a Python/FastAPI hybrid ML recommendation engine.
-- 🚀 **Recently shipped:** [**CodeSync AI**](https://code-sync-ai-eight.vercel.app/), a real-time technical interview platform featuring Monaco + Yjs CRDT editing, Chrome/Firefox WebRTC video & screen sharing, and automated Gemini AI code evaluation.
+- 🚀 **Recently shipped:** [**Kovexo**](https://kovexo.vercel.app/) ([System Video](https://youtu.be/AmVdIsIcVvY)), a full-stack e-commerce platform with an admin dashboard, PayPal Sandbox checkout, Redis caching, and a Python/FastAPI hybrid ML recommendation engine. *(For admin credentials, please reach out via email or LinkedIn.)*
+- 💻 **Also in production:** [**CodeSync AI**](https://code-sync-ai-eight.vercel.app/), a real-time technical interview platform featuring Monaco + Yjs CRDT editing, Chrome/Firefox WebRTC video & screen sharing, and automated Gemini AI code evaluation.
 - 🎓 **Certifications & Training:** Fortinet Certified Associate (FCA) & Fundamentals (FCF), Oracle Next Education (Data Science), and INFOTEP Big Data.
 - 🤝 **Open to:** Backend / Full-Stack engineering roles, freelance projects, and technical collaborations.
 
@@ -25,8 +26,8 @@ Outside of work, I focus on building end-to-end production systems—from real-t
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Kovexo** | Full-stack e-commerce platform & admin analytics dashboard with a hybrid collaborative filtering + TF-IDF recommendation microservice. | TypeScript, React, Express, Python, FastAPI, Scikit-learn, Prisma, PostgreSQL, Redis, PayPal API | [Code](https://github.com/ADRDevp/Kovexo) • [Live Demo](https://kovexo.vercel.app/) • [Video](https://youtu.be/AmVdIsIcVvY) |
 | **CodeSync AI** | Real-time collaborative technical interview platform with live video/screen sharing, anti-paste proctoring, and AI-powered code reviews. | TypeScript, React, Node.js, Socket.io, Yjs, WebRTC, Prisma, PostgreSQL, Redis, Gemini API | [Code](https://github.com/ADRDevp/CodeSync_AI) • [Live Demo](https://code-sync-ai-eight.vercel.app/) |
-| **Kovexo** *(WIP)* | Full-stack e-commerce platform & admin analytics dashboard with a hybrid collaborative filtering + TF-IDF recommendation microservice. | TypeScript, React, Express, Python, FastAPI, Scikit-learn, Prisma, PostgreSQL, Redis, Stripe | [Code](https://github.com/ADRDevp/Kovexo) |
 | **GitOps Helm App** | Declarative Kubernetes continuous delivery pipeline with automated drift detection, reconciliation, and self-healing. | Kubernetes, Helm, Argo CD, Docker | [Code](https://github.com/ADRDevp/gitops-helm-app) |
 | **CRUD RRHH** | Full-stack Human Resources management application with layered REST API architecture and responsive SPA interface. | Java, Spring Boot, Hibernate/JPA, React, SQL | [BackEnd](https://github.com/ADRDevp/CRUD-RRHH-BackEnd) • [FrontEnd](https://github.com/ADRDevp/CRUD-RRHH-FrontEnd) |
 
