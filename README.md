@@ -1,27 +1,95 @@
-# 💫 About Me:
-👋 Hey there! I'm Gabriel<br><br>I'm a passionate software developer from the Dominican Republic, eager to learn, grow, and innovate. At just 20 years old, I'm on a mission to sharpen my skills, contribute to exciting projects, and make an impact in the tech world.<br><br>💡 What drives me?<br><br>    🔥 A deep love for coding and problem-solving<br>    🚀 The thrill of building real-world applications<br>    🌍 The desire to collaborate and learn from top developers<br><br>🔧 Tech stack & interests:<br>I have experience with C++, C#, Java, Python, SQL, Angular, API REST, and more! I also follow Agile methodologies to create efficient and scalable solutions.<br><br>💼 Looking for opportunities!<br>I'm open to internships, collaborations, and freelance projects. If you're looking for a dedicated, fast-learning developer, let's connect!<br><br>📬 Get in touch:<br><br>    📧 magabriel1604@gmail.com<br>    Let's build something amazing together! 🚀💻
+# Hi, I'm Gabriel Mejía 👋
 
+**Software Engineering Student @ INTEC • Software & Systems Intern • Full-Stack, Backend & DevOps**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-mejia-acosta-7258962aa) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ADRDevp&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ADRDevp&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ADRDevp&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ADRDevp&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ADRDevp&limit=5&theme=holi&combine_all_yearly_contributions=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-mejia-acosta-7258962aa)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:magabriel1604@gmail.com)
+[![Live Demo](https://img.shields.io/badge/Featured_Demo-CodeSync_AI-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://code-sync-ai-eight.vercel.app/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ADRDevp&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 💡 About Me
+
+I'm a Software Engineering student at **INTEC** in Santo Domingo, Dominican Republic, currently working as a **Software & Systems Intern at Pontezuela**, where I handle QA on enterprise HR software, client system deployments, CMDB data management, and Power BI reporting.
+
+Outside of work, I focus on building end-to-end production systems—from real-time collaborative platforms and transactional APIs to applied Machine Learning microservices and GitOps pipelines.
+
+- 🔭 **Currently building:** **Kovexo**, a full-stack e-commerce platform with an admin dashboard, Stripe webhooks, Redis caching, and a Python/FastAPI hybrid ML recommendation engine.
+- 🚀 **Recently shipped:** [**CodeSync AI**](https://code-sync-ai-eight.vercel.app/), a real-time technical interview platform featuring Monaco + Yjs CRDT editing, Chrome/Firefox WebRTC video & screen sharing, and automated Gemini AI code evaluation.
+- 🎓 **Certifications & Training:** Fortinet Certified Associate (FCA) & Fundamentals (FCF), Oracle Next Education (Data Science), and INFOTEP Big Data.
+- 🤝 **Open to:** Backend / Full-Stack engineering roles, freelance projects, and technical collaborations.
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **CodeSync AI** | Real-time collaborative technical interview platform with live video/screen sharing, anti-paste proctoring, and AI-powered code reviews. | TypeScript, React, Node.js, Socket.io, Yjs, WebRTC, Prisma, PostgreSQL, Redis, Gemini API | [Code](https://github.com/ADRDevp/CodeSync_AI) • [Live Demo](https://code-sync-ai-eight.vercel.app/) |
+| **Kovexo** *(WIP)* | Full-stack e-commerce platform & admin analytics dashboard with a hybrid collaborative filtering + TF-IDF recommendation microservice. | TypeScript, React, Express, Python, FastAPI, Scikit-learn, Prisma, PostgreSQL, Redis, Stripe | [Code](https://github.com/ADRDevp/Kovexo) |
+| **GitOps Helm App** | Declarative Kubernetes continuous delivery pipeline with automated drift detection, reconciliation, and self-healing. | Kubernetes, Helm, Argo CD, Docker | [Code](https://github.com/ADRDevp/gitops-helm-app) |
+| **CRUD RRHH** | Full-stack Human Resources management application with layered REST API architecture and responsive SPA interface. | Java, Spring Boot, Hibernate/JPA, React, SQL | [BackEnd](https://github.com/ADRDevp/CRUD-RRHH-BackEnd) • [FrontEnd](https://github.com/ADRDevp/CRUD-RRHH-FrontEnd) |
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+**Backend & Real-Time**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+
+**Databases, Data & Machine Learning**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**DevOps & Cloud**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ADRDevp&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADRDevp&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ADRDevp&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://visitcount.itsvg.in/api?id=ADRDevp&icon=0&color=12" alt="Profile Views" />
+</p>
