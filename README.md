@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel Mejía 👋
 
-**Software Engineering Student @ INTEC • Software & Systems Intern • Full-Stack, Backend & DevOps**
+**Software Engineering Student @ INTEC And QA Intern @ PONTEZUELA TECH SRL • Software & Systems Intern • Full-Stack, Backend & DevOps**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-mejia-acosta-7258962aa)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:magabriel1604@gmail.com)
