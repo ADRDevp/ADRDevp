@@ -26,8 +26,8 @@ Outside of work, I focus on building end-to-end production systems—from real-t
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Kovexo** | Full-stack e-commerce platform & admin analytics dashboard with a hybrid collaborative filtering + TF-IDF recommendation microservice. | TypeScript, React, Express, Python, FastAPI, Scikit-learn, Prisma, PostgreSQL, Redis, PayPal API | [Code](https://github.com/ADRDevp/Kovexo) • [Demo](https://kovexo.vercel.app/) • [Video](https://youtu.be/AmVdIsIcVvY) |
-| **CodeSync AI** | Real-time collaborative technical interview platform with live video/screen sharing, anti-paste proctoring, and AI-powered code reviews. | TypeScript, React, Node.js, Socket.io, Yjs, WebRTC, Prisma, PostgreSQL, Redis, Gemini API | [Code](https://github.com/ADRDevp/CodeSync_AI) • [Demo](https://code-sync-ai-eight.vercel.app/) |
+| **Kovexo** | Full-stack e-commerce platform & admin analytics dashboard with a hybrid collaborative filtering + TF-IDF recommendation microservice. | TypeScript, React, Express, Python, FastAPI, Scikit-learn, Prisma, PostgreSQL, Redis, PayPal API | [Code](https://github.com/ADRDevp/Kovexo) • [Live Demo](https://kovexo.vercel.app/) • [Video](https://youtu.be/AmVdIsIcVvY) |
+| **CodeSync AI** | Real-time collaborative technical interview platform with live video/screen sharing, anti-paste proctoring, and AI-powered code reviews. | TypeScript, React, Node.js, Socket.io, Yjs, WebRTC, Prisma, PostgreSQL, Redis, Gemini API | [Code](https://github.com/ADRDevp/CodeSync_AI) • [Live Demo](https://code-sync-ai-eight.vercel.app/) |
 | **GitOps Helm App** | Declarative Kubernetes continuous delivery pipeline with automated drift detection, reconciliation, and self-healing. | Kubernetes, Helm, Argo CD, Docker | [Code](https://github.com/ADRDevp/gitops-helm-app) |
 | **CRUD RRHH** | Full-stack Human Resources management application with layered REST API architecture and responsive SPA interface. | Java, Spring Boot, Hibernate/JPA, React, SQL | [BackEnd](https://github.com/ADRDevp/CRUD-RRHH-BackEnd) • [FrontEnd](https://github.com/ADRDevp/CRUD-RRHH-FrontEnd) |
 
